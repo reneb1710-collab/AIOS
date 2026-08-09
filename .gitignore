@@ -1,0 +1,37 @@
+# Operating-system metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor and temporary files
+*.swp
+*.swo
+*.tmp
+*.temp
+*~
+.idea/
+.vscode/
+
+# Python and tooling caches if future validation tooling is added
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local environments and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Generated release and build output
+dist/
+build/
+coverage/
+site/
+
+# Local audit output
+audit-output/
+validation-output/
