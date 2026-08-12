@@ -38,14 +38,14 @@ unresolved where the repository does not contain evidence for them.
 
 | Inventory group | Count | Current condition | Required follow-up |
 |---|---:|---|---|
-| Root controls and public surface | 10 | Present; legal, security, and activation controls remain incomplete. | Assign owners; resolve license and public-operation decisions. |
+| Root controls and public surface | 12 | Present; security and activation controls remain incomplete. | Assign owners; resolve remaining public-operation decisions. |
 | GitHub-local configuration | 3 | Navigation and pull-request guidance present; ownership and issue controls are not active. | Add verified ownership and community configuration when contribution intake is approved. |
 | Documentation navigation views | 14 | Family landing pages present. | Register views and materialize required category indexes. |
 | Canonical engineering records | 15 | Foundational records, WP-001/WP-002 assets, programme control, and reviews present; several remain drafts or historical snapshots. | Reconcile remaining aliases, status, owners, and relationships. |
 | Register data view | 1 | This provisional inventory is present but not yet authoritative. | Promote or replace it with an approved Register record set. |
 | Release records | 8 | v0.1.0 package present as a draft and explicitly NOT READY. | Reconcile package membership and add immutable source evidence after a commit exists. |
 | Templates, examples, and assets navigation | 10 | Reserved navigation and template surfaces present. | Register active templates and retain future directories only when governed assets exist. |
-| **Total files in snapshot** | **61** | **Controlled working baseline including this register view** | **Complete repository-wide registration and convert the view into an authoritative Register record set.** |
+| **Total files in snapshot** | **63** | **Controlled working baseline including this register view and the licensing package** | **Complete repository-wide registration and convert the view into an authoritative Register record set.** |
 
 ## Complete path inventory
 
@@ -58,6 +58,8 @@ unresolved where the repository does not contain evidence for them.
 - `CODE_OF_CONDUCT.md` — governance surface; identifier pending allocation; Draft; inactive until enforcement is configured.
 - `CONTRIBUTING.md` — contributor governance surface; identifier pending allocation; Draft; inactive until contribution intake is approved.
 - `GOVERNANCE.md` — governance navigation pointer; identifier pending allocation; Draft; subordinate to canonical governance records.
+- `LICENSE` — repository license; identifier pending allocation; Apache License 2.0.
+- `NOTICE` — project attribution notice; identifier pending allocation; Apache License 2.0 companion file.
 - `README.md` — public project orientation; identifier pending allocation; Draft; NOT READY.
 - `SECURITY.md` — security guidance; identifier pending allocation; Draft; private reporting path not active.
 - `SUPPORT.md` — support boundary; identifier pending allocation; Draft; no support commitment.

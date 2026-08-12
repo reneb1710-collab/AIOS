@@ -20,7 +20,7 @@ AIOS v0.1.0 Foundations has not been approved as the first public architectural 
 
 The current decision is recorded in the [AIOS-REV-0002 Release Readiness Review](docs/reviews/AIOS-REV-0002-release-readiness-assessment.md) and the [AIOS-TSC-0001 Resolution](docs/governance/AIOS-TSC-0001-resolution-rev-0002.md).
 
-This repository is a public engineering draft. It is not yet a licensed open-source release, and it does not currently contain a reference implementation, validation tooling, or conformance system.
+This repository is a public engineering draft. Its repository contents are licensed under the [Apache License 2.0](LICENSE), but AIOS v0.1.0 Foundations is not an authorized release. The repository does not currently contain a reference implementation, validation tooling, or conformance system.
 
 ---
 
@@ -259,11 +259,11 @@ Support boundaries and future communication channels are described in [SUPPORT.m
 
 ---
 
-## License Status
+## License
 
-No approved LICENSE file is currently present.
+The repository contents are licensed under the [Apache License 2.0](LICENSE). Project attribution is recorded in [NOTICE](NOTICE).
 
-AIOS v0.1.0 Foundations cannot be presented as an open-source release until licensing is decided, published, and included in the release record.
+This licensing status does not change the engineering status of AIOS v0.1.0 Foundations, which remains **NOT READY** and is not an authorized release.
 
 ## Repository Qualification
 

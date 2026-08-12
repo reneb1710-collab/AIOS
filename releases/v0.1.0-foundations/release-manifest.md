@@ -25,7 +25,7 @@
 - SDKs;
 - validation or conformance tooling;
 - CI/CD and GitHub Actions;
-- a release license;
+- a TSC release authorization;
 - public support commitments; and
 - a ratified v0.1.0 baseline.
 

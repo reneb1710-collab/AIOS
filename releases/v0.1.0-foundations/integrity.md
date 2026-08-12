@@ -8,7 +8,7 @@
 - Release commit: not created
 - Package hash: not assigned
 - Asset hashes: not recorded
-- License: not approved
+- License: Apache License 2.0; repository licensing package present
 - Release decision: NOT READY
 
 ## Required before publication

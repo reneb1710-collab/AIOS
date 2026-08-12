@@ -16,3 +16,7 @@ This file is a navigation pointer. It does not replace the AIOS Constitution, Op
 AIOS v0.1.0 Foundations remains **NOT READY**. The current release decision is governed by the TSC resolution and the associated release-readiness review.
 
 The README, this pointer, issues, discussions, and project boards do not override authoritative governance records.
+
+## Repository license
+
+Repository contents are licensed under the [Apache License 2.0](LICENSE). Project attribution is recorded in [NOTICE](NOTICE). The license governs reuse of repository contents; it does not create governance authority, release approval, conformance, or contribution activation.

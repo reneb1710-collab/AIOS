@@ -16,6 +16,8 @@ This page is the human navigation view for the AIOS Engineering Asset Register. 
 6. [TSC Resolution](../governance/AIOS-TSC-0001-resolution-rev-0002.md)
 7. [v0.1.0 Foundations package](../../releases/v0.1.0-foundations/README.md)
 
+Repository licensing: [LICENSE](../../LICENSE) and [NOTICE](../../NOTICE).
+
 ## Canonical document families
 
 - [Governance](../governance/README.md)

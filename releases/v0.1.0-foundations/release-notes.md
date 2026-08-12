@@ -16,6 +16,7 @@ This package presents the first AIOS engineering foundation for review. It conta
 - TSC resolution
 - Repository information architecture
 - Public repository companion-document drafts
+- Apache License 2.0 and project attribution notice
 
 ## What is not included
 
@@ -23,4 +24,4 @@ This package contains no production software, runtime, model, orchestration engi
 
 ## Known limitations
 
-The package is not a ratified or released baseline. Authority, semantic model, traceability, security and privacy controls, public governance surfaces, licensing, release evidence, and populated index records remain subject to the open findings recorded in AIOS-REV-0002 and AIOS-TSC-0001.
+The package is not a ratified or released baseline. Authority, semantic model, traceability, security and privacy controls, public governance surfaces, release evidence, and populated index records remain subject to the open findings recorded in AIOS-REV-0002 and AIOS-TSC-0001.

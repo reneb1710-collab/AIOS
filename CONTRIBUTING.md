@@ -39,7 +39,9 @@ Do not disclose security vulnerabilities through public issues or discussions. F
 
 ## License
 
-No approved project license is currently present. Contribution and redistribution terms must be settled before the first public release.
+Repository contributions and redistribution are governed by the [Apache License 2.0](LICENSE), with project attribution recorded in [NOTICE](NOTICE). Do not submit material that you do not have the right to contribute under those terms.
+
+This repository license does not activate public contribution intake or authorize an AIOS release. The activation status above remains controlling.
 
 ## Current repository controls
 

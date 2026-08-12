@@ -13,6 +13,8 @@ The controlling records are:
 - [AIOS-REV-0002 Release Readiness Review](../docs/reviews/AIOS-REV-0002-release-readiness-assessment.md)
 - [AIOS-TSC-0001 Resolution](../docs/governance/AIOS-TSC-0001-resolution-rev-0002.md)
 
+Repository licensing is recorded in the root [LICENSE](../LICENSE) and [NOTICE](../NOTICE) files. Licensing does not change the current **NOT READY** release decision.
+
 A GitHub Release must not be created until the TSC changes the release decision and the package contains the required evidence.
 
 ## Package reconciliation status
