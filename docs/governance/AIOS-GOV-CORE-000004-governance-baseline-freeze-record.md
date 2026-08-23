@@ -260,7 +260,64 @@ conditions. WP-003 remains outside this activity.
 | 0.2.0 | 2026-08-09 | Recorded WP-002 approval for baseline control and separated reconciled programme status from remaining navigation, registration, ownership, and effectiveness conditions. No constitutional or routing design changed. | AIOS Governance Baseline Finalisation instruction; WP-001 and WP-002 approval disposition. |
 | 0.3.0 | 2026-08-09 | Recorded RR-001 registration of the WP-001/WP-002 baseline assets and deferred-action ownership metadata. No constitutional or routing design changed. | AIOS Repository Readiness Sprint RR-001; AIOS-0002 Appendix A. |
 | 0.4.0 | 2026-08-09 | Recorded readiness for the first immutable Git baseline as a non-release engineering snapshot. Public release and AIOS v0.1.0 conditions remain open. | RR-001 final readiness assessment. |
+| 0.4.0 + addendum (header version field intentionally unchanged) | 2026-08-23 | Appended §13 Addendum recording post-preparation facts with preserved temporal semantics: original preparation-time baseline state; subsequent baseline commit 56e3be39e8ad90196045f607c805af377f321cca; annotated tag `baseline/governance-v1` (tag object b76670c9e6bc9e8108a28f5433d7fbc3080d1543; tag target 56e3be39e8ad90196045f607c805af377f321cca); tag-name deviation from the §8.2 recommendation; subsequent licensing commit 43b137ef261af87edc7d7e34e28acabbb6177e94; remote-state separation; and non-effectiveness/non-release confirmations. No existing line of this record was modified. | Pre-implementation authority check: addendum permitted (B); W-4 evidence-integrity remediation instruction; append-only mechanism per §9.1 and this change history. |
 
 **Validation status:** Prepared for baseline review; no commit or tag created.  
 **Effective authority:** None created by this record.  
 **Next action:** Reconcile the listed baseline conditions before creating the first immutable Git commit.
+
+## 13. Addendum — Temporal Record of Baseline Establishment and Subsequent History
+
+**Addendum status:** Append-only evidence addendum under §9.1 and §12 change control, recorded 2026-08-23. This addendum modifies no existing line of this record and preserves the temporal semantics of the original preparation. It is not a new governance decision and creates no authority.
+
+### 13.1 Original freeze (preparation-time state)
+
+- Preparation: 2026-08-08.
+- Finalisation: 2026-08-09.
+- Original baseline state at those dates: no Git commit existed yet; no tag existed yet; no LICENSE/NOTICE file existed yet.
+
+The original header lines of this record — the recommended baseline identifier AIOS-GIT-BASELINE-000001 ("not yet created"), "Repository state: … no Git commit exists", and "tag not yet created" — are temporally bounded statements describing this preparation-time state on 2026-08-08/09. They were accurate when written, remain accurate as historical statements of that moment, and are intentionally left unchanged; they are explained, not retracted, by this addendum.
+
+### 13.2 Baseline established subsequently
+
+After finalisation, the first immutable baseline was established as:
+
+| Item | Value |
+|---|---|
+| Baseline commit | 56e3be39e8ad90196045f607c805af377f321cca (2026-08-09) |
+| Baseline tag | `baseline/governance-v1` |
+| Annotated tag object | b76670c9e6bc9e8108a28f5433d7fbc3080d1543 |
+| Tag target | 56e3be39e8ad90196045f607c805af377f321cca |
+
+### 13.3 Tag-name deviation (historical fact only)
+
+The recommended tag name in §8.2 was different (`aios-baseline-000001`); the actual tag name created is `baseline/governance-v1`. This deviation is recorded here as historical fact only. The original recommendation in §8.2 is preserved verbatim and is not rewritten.
+
+### 13.4 Subsequent commit
+
+- Licensing commit: 43b137ef261af87edc7d7e34e28acabbb6177e94 (2026-08-12), which introduced LICENSE and NOTICE.
+
+### 13.5 Temporal and integrity semantics
+
+- Later commits do not modify the tagged baseline snapshot; the tagged snapshot at 56e3be39e8ad90196045f607c805af377f321cca remains immutable.
+- Later commits do not acquire baseline membership; baseline membership remains exactly the tagged snapshot.
+- The licensing commit occurred after the original baseline.
+- No retroactive licensing existed at the original baseline: at preparation time no LICENSE file was present (§7.1), and the licensing commit did not alter that earlier state.
+- No bootstrap occurred; constitutional transition has not been executed.
+- The Authority & Decision Matrix and Governance Authority Inventory remain non-effective.
+- AIOS v0.1.0 Foundations remains NOT READY.
+- No release status changed through any event recorded in this addendum or through the addendum itself.
+
+### 13.6 Remote state (recorded for integrity separation)
+
+The repository has a remote `origin`. At recording time, local branch `main` pointed to the licensing commit 43b137ef261af87edc7d7e34e28acabbb6177e94, and `origin/main` contained that same history plus three subsequent commits (3d7380d, 5a46800, 0f8fcd0 — README.md, SECURITY.md, and CODE_OF_CONDUCT.md updates dated 2026-08-12). For clarity:
+
+- Original baseline: only the tagged snapshot 56e3be39e8ad90196045f607c805af377f321cca.
+- Subsequent local history: the licensing commit 43b137ef261af87edc7d7e34e28acabbb6177e94 plus uncommitted working-tree changes.
+- Subsequent origin/main history: the three commits listed above.
+
+The origin/main commits are subsequent repository history only. They do not belong to the baseline, do not acquire baseline membership, and do not change any status recorded in this record or its addendum.
+
+### 13.7 Addendum non-effectiveness
+
+This addendum is evidence-only. It allocates no identifier, executes no lifecycle transition, activates no authority, and does not authorize acceptance, effectiveness, conformance, release, or ratification of any asset.
