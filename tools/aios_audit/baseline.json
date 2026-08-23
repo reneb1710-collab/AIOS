@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "tool": "aios-audit",
+  "note": "Tooling configuration only; not an AIOS governance record.",
+  "entries": [
+    {
+      "id": "BASE-EXPECTED-TAG-4afedc6430",
+      "rule": "BASE-EXPECTED-TAG",
+      "category": "BASELINE",
+      "severity": "LOW",
+      "confidence": "MEDIUM",
+      "path": "",
+      "fingerprint": "fp936a151352e1e20d",
+      "rationale": "Accepted environmental/expected conditions: v0.1.0 tag intentionally absent while release is NOT READY; upstream sync state is informational",
+      "owner": "audit-maintenance",
+      "created": "2026-08-23",
+      "review_date": "2027-02-19",
+      "status": "ACTIVE",
+      "scope": "path"
+    },
+    {
+      "id": "GIT-021-1aabe66a16",
+      "rule": "GIT-021",
+      "category": "GIT",
+      "severity": "INFO",
+      "confidence": "HIGH",
+      "path": "",
+      "fingerprint": "fp0735a50a78f9f144",
+      "rationale": "Accepted environmental/expected conditions: v0.1.0 tag intentionally absent while release is NOT READY; upstream sync state is informational",
+      "owner": "audit-maintenance",
+      "created": "2026-08-23",
+      "review_date": "2027-02-19",
+      "status": "ACTIVE",
+      "scope": "path"
+    }
+  ]
+}

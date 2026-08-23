@@ -1,0 +1,74 @@
+# AIOS validation-tooling CI.
+#
+# This pipeline validates the aios-audit TOOLING only (lint, tests, CLI
+# behavior).  It does not govern AIOS: running these jobs creates no
+# governance authority and changes no AIOS records.
+#
+# Failure policy:
+#  - lint/test failures fail CI;
+#  - the live repository audit is executed for smoke/determinism purposes
+#    only — historical findings do NOT fail CI (no --fail-on flags);
+#  - only --fail-on-new against a controlled fixture can fail on findings.
+
+name: tooling
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  tooling:
+    name: ${{ matrix.os }} / py${{ matrix.python-version }}
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python-version: ["3.10", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Install tooling with dev dependencies
+        run: pip install -e ".[dev]"
+
+      - name: Lint
+        run: ruff check tools tests
+
+      - name: Test suite
+        run: pytest -q
+
+      - name: CLI smoke — installed entry point
+        run: aios-audit --help
+
+      - name: CLI smoke — module entry point
+        run: python -m aios_audit --list-categories
+
+      - name: Audit smoke — JSON parses and is deterministic
+        shell: bash
+        run: |
+          aios-audit --repo . --json > run1.json
+          python -c "import json; d = json.load(open('run1.json', encoding='utf-8')); print('findings:', d['summary']['total'])"
+          aios-audit --repo . --json --as-of 2026-08-23 > run2.json
+          aios-audit --repo . --json --as-of 2026-08-23 > run3.json
+          diff run2.json run3.json && echo "deterministic"
+
+      - name: Regression gate — fixture with --fail-on-new
+        shell: bash
+        run: |
+          set -e
+          mkdir -p fixture-repo
+          printf 'See [ghost](docs/missing.md).\n' > fixture-repo/broken-link.md
+          FID=$(aios-audit --repo fixture-repo --json | python -c "import json,sys; d=json.load(sys.stdin); print(next(f['id'] for f in d['findings'] if f['rule']=='REF-MISS'))")
+          aios-audit --repo fixture-repo --write-baseline "$FID" --rationale "fixture acceptance" --review-days 365
+          aios-audit --repo fixture-repo --baseline --fail-on-new
+          printf 'See [ghost2](docs/also-missing.md).\n' > fixture-repo/new-defect.md
+          if aios-audit --repo fixture-repo --baseline --fail-on-new; then
+            echo "regression gate failed to fire"; exit 1
+          else
+            echo "regression correctly detected (exit 1)"
+          fi
