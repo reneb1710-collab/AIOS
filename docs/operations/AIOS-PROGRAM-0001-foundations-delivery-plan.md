@@ -238,19 +238,27 @@ The structural critical path is:
 
 **WP-001 → WP-002 → WP-003 → WP-004 → WP-006 → WP-008 → WP-007 → WP-010 → WP-011**
 
-WP-005 must converge before WP-006. WP-009 may run in parallel after the authority, architecture,
-requirements, and traceability evidence are available, but it must complete before WP-010. WP-009 may
-exercise WP-002 after WP-002 reaches Review Ready; WP-002 need not be Complete for the exercise to begin.
+WP-005 must converge before WP-006. WP-009 may prepare governance exercises after WP-002 reaches
+Review Ready. Execution of a WP-003-related exercise requires Review Ready WP-003 material, but does
+not require WP-003 to be Complete or Effective. WP-009 must complete the exercises required by WP-010
+before the release rehearsal can close.
 
-WP-009 produces operational governance evidence consumed by WP-001 for final constitutional readiness and by WP-011 for ratification. This is an evidence dependency, not a reverse execution dependency: WP-009 remains downstream of the authority and architectural baselines it exercises.
+WP-009 produces operational governance evidence consumed by WP-001 for final constitutional
+readiness and by WP-011 for ratification. This is an evidence dependency, not a reverse execution
+dependency. WP-009 exercises the authority and review routes; it does not accept WP-003, and its
+exercise evidence is not a prerequisite for the existence or authoring of the architecture.
 
 ### 8.4 Parallel work
 
 After WP-002 is complete:
 
-- WP-003 may establish the architectural boundary.
-- WP-005 may begin registering known baseline assets.
-- WP-008 may define minimum evidence semantics.
+- WP-003 may draft the architectural boundary and prepare Review Ready evidence.
+- WP-005 may begin provisional registration of known baseline assets where the Register process
+  permits it.
+- WP-008 may prepare evidence-model work from the existing Framework and Register.
+
+The preceding activities remain non-effective until the applicable authority, review, registration,
+and release conditions are satisfied.
 
 After WP-003 and WP-004 are sufficiently defined:
 
@@ -264,12 +272,12 @@ Parallel work must not create conflicting terminology, identifiers, or authority
 | Work package | Blocked by |
 |---|---|
 | WP-002 | None — WP-001 constitutional baseline approved; WP-002 coverage closure remains |
-| WP-003 | WP-001 and WP-002 |
-| WP-004 | WP-003 and normalized terminology |
-| WP-005 | WP-001, WP-002, and Register authority |
+| WP-003 | WP-001 and WP-002 for authorized drafting; constitutional transition, effective M-11 authority, terminology readiness, review, and registration for normative acceptance |
+| WP-004 | WP-003 Review Ready material for the final requirements baseline; provisional drafting may use existing authoritative sources |
+| WP-005 | WP-001, WP-002, and Register authority; final architecture registration consumes the allocated architecture identity and relationships |
 | WP-006 | WP-003, WP-004, and WP-005 |
 | WP-007 | WP-004, WP-006, and WP-008 |
-| WP-009 | WP-001 through WP-006 have reached their exercise-entry criteria; WP-002 must be Review Ready, not Complete |
+| WP-009 | WP-002 is Review Ready and each exercised asset has reached its exercise-entry criteria; WP-003 supplies Review Ready material but WP-009 does not accept it |
 | WP-010 | WP-004 through WP-009 |
 | WP-011 | WP-010 and integrated review evidence |
 
@@ -279,7 +287,7 @@ Parallel work must not create conflicting terminology, identifiers, or authority
 |---|---|---|---|---|
 | M-000 | Programme Authorization | Programme plan | Programme owner and TSC review path recorded. | Not Started |
 | M-001 | Authority Established | WP-001, WP-002 | Constitutional authority and decision rights are adopted. | In Progress |
-| M-002 | Architectural Boundary | WP-003 | Reference Architecture is reviewed and accepted for v1.0 scope. | Not Started |
+| M-002 | Architectural Boundary | WP-003 | Reference Architecture has completed the required reviews, has normative M-11 acceptance from the effective Architecture Authority, and is registered for v1.0 scope; this milestone does not itself make the asset Released. | Not Started |
 | M-003 | Foundations Control Baseline | WP-004, WP-005, WP-006, WP-008 | Requirements, assets, traceability, and evidence model are synchronized. | Not Started |
 | M-004 | Governance Exercised | WP-007, WP-009 | Conformance and governance processes produce reviewable evidence. | Not Started |
 | M-005 | Release Candidate | WP-010 | An independent party can reproduce the release package and readiness decision. | Not Started |
@@ -392,6 +400,16 @@ The change record must state the problem, alternatives, affected work packages, 
 compatibility impact, evidence impact, reviewers, and required decision authority.
 
 Historical reviews and TSC resolutions must not be rewritten to make the programme appear complete.
+
+### 14.1 Recorded change annotation — WP-003 programme-definition provenance correction (evidentiary only)
+
+This annotation documents an evidence-integrity correction only. It changes no programme scope, dependency order, milestone exit criteria, v1.0 boundary, release-critical evidence, authority responsibility, deferred-work status, or completion criterion.
+
+- **Provenance defect:** The corrected WP-003 programme definition in Section 21 existed as an uncommitted working-tree modification while WP-003 drafting proceeded. The governed source revision baseline is commit 43b137ef261af87edc7d7e34e28acabbb6177e94 (43b137e), which does not contain that correction; without this annotation, readers could mistake the working tree for the committed programme state.
+- **Correction:** The provenance distinction between the committed source baseline, the working-tree correction present during drafting, and the future committed correction is now recorded here and in the WP-003 architecture and discovery artifacts. The substantive WP-003 definition already present in the working tree is preserved unchanged.
+- **Affected work package:** WP-003 Foundations Reference Architecture — definition provenance only. Its current status remains **Not Started**, and no new programme state is created.
+- **Risk:** Evidence-integrity risk only: provenance ambiguity between the committed baseline and the working-tree correction could corrupt traceability of WP-003 inputs. No technical or governance risk is introduced or treated by this annotation.
+- **Why this does not authorize acceptance or release:** This annotation is evidentiary and provenance-only. It does not authorize WP-003 acceptance, effectiveness, conformance, ratification, identifier allocation, bootstrap, or any release state change; AIOS v0.1.0 Foundations remains NOT READY. No new authority is created or exercised; the annotation is recorded under this plan's existing change-control principles and remains subordinate to the applicable authorities.
 
 ## 15. Progress Tracking
 
@@ -594,33 +612,145 @@ creating a second governance hierarchy.
 **Implementation evidence:** Approved v0.8.0 [AIOS-GOV-CORE-000001 - Authority & Decision Matrix](../governance/AIOS-GOV-CORE-000001-authority-and-decision-matrix.md) is the derived implementation of [AIOS-GOV-CORE-000002 - Governance Authority Inventory](../governance/AIOS-GOV-CORE-000002-governance-authority-inventory.md) and is synchronized to the approved WP-001 constitutional boundary. The inventory-to-matrix coverage is currently: 46 actions fully routed, 0 partially routed, 14 deferred, 0 unrouted, and 0 ambiguous. The eight reusable pattern models close the genuine routing gaps. The emergency boundary clarification now states that GP-02 governs containment and automatic expiry, G-19 is the exclusive deferred constitutional renewal route, and durable release-state changes remain M-16 decisions. The fourteen deferred actions remain explicit non-effective controls pending constitutional, operational, or external evidence. WP-002 is approved for baseline control; the Matrix and Inventory remain non-effective pending registration, constitutional bootstrap, applicable authority appointment, and required downstream evidence. WP-009 governance-exercise evidence remains outstanding.
 
 **Recommended next activity:** WP-003 Foundations Reference Architecture, after the first immutable
-Git baseline and applicable registration conditions are complete. WP-003 remains Not Started and is
-not initiated by this status update.
+Git baseline and a permitted provisional registration or identifier-intake path are available.
+Complete registration remains an acceptance and baseline dependency, not an authoring prerequisite.
+WP-003 remains Not Started and is not initiated by this status update.
 
 ### WP-003 — Foundations Reference Architecture
 
-**Purpose:** Define the bounded AIOS v1.0 architecture, boundaries, interfaces, dependencies, and
-explicit exclusions.
+**Purpose:** Define one bounded AIOS v1.0 Foundations Reference Architecture. The specification
+establishes the conceptual system boundary to which requirements, risks, security and privacy
+controls, interfaces, evidence, conformance, and future implementation profiles apply.
 
-**Ownership boundary:** WP-003 defines the bounded Reference Architecture and its interfaces, dependencies, and exclusions. Independent architecture review and governance disposition are executed by the applicable review authority through WP-009; WP-003 consumes the resulting evidence.
+**Ownership boundary:** WP-003 owns architecture definition, architecture authoring evidence,
+architecture completeness, architecture-specific findings, and revisions. It does not own
+constitutional authority, governance policy, requirements, conformance, evidence-model semantics,
+asset registration, release procedure, runtime implementation, or product design.
+
+Architecture Review Authority owns technical architecture review. Independent Review Authority owns
+independent challenge and review evidence. The effective Architecture Authority owns normative
+architecture acceptance through M-11. WP-009 owns governance-exercise execution and exercise
+evidence; it does not accept, approve, or become the acceptance authority for WP-003.
 
 **Existing authoritative owner:** TSC-authorized new architecture specification; Architecture Framework
-§1, §3, §16, and §21; Architecture Authority after WP-002.
+§1, §3, §16, and §21. WP-003 must consume constitutional and Matrix authority and must not create an
+Architecture Authority, expand M-11, or reinterpret the Constitution.
 
-**Dependencies:** WP-001; WP-002; constitutional scope; normalized terminology.
+**Dependencies:** WP-001 and WP-002 provide the approved constitutional and decision-control
+baseline. Existing Architecture Framework and Asset Register terminology remains authoritative.
+Constitutional bootstrap, effective Architecture Authority delegation, completed independent review,
+and allocated registration metadata are prerequisites for normative acceptance or effectiveness, not
+prerequisites for non-effective drafting and review preparation. If a required authority is
+unavailable, the programme fails closed.
 
-**Deliverables:** Bounded Reference Architecture; system and responsibility boundaries; major interfaces;
-dependency model; assumptions; risk boundaries; v1.0 exclusions; relationship to the Constitution,
-Framework, Requirements Baseline, and conformance profiles.
+**Lifecycle interpretation:** WP-003 uses the Architecture Framework lifecycle:
 
-**Completion evidence:** Architecture review and finding-disposition evidence produced through WP-009; recorded alternatives; boundary and dependency
-walkthrough; accepted findings; registered version.
+Draft → Review → Revision → Accepted → Released → Deprecated → Archived
 
-**Exit criteria:** The architecture is accepted for v1.0 scope and does not claim runtime, physical,
-provider, or conformance capabilities outside its evidence.
+Review Ready is a submission/readiness predicate for entry to Review. It is not a new lifecycle
+state and does not create authority. Accepted means normative acceptance after a valid authority
+decision. Released is the effective baseline/release state. Effective is not an additional
+lifecycle authority or state.
 
-**Risks:** Scope expansion, implementation leakage, vendor-specific assumptions, or architecture becoming
-authoritative before review.
+**Pre-bootstrap boundary:** Before constitutional transition, WP-003 may perform architecture
+drafting, self-review, Review Ready preparation, independent architecture review, findings, revision,
+provisional evidence production, and provisional registration metadata where the Register process
+permits it. Independent architecture review is distinct from Independent Bootstrap Validation and
+does not create constitutional authority.
+Pre-bootstrap work MUST NOT create normative acceptance, effective Architecture Authority,
+constitutional governance, release authority, or effective release state. Independent review findings
+cannot substitute for acceptance. No alternate authority may be inferred when M-11 authority is
+unavailable.
+
+**Authoritative scope and deliverables:** The single Foundations Reference Architecture shall define,
+at a conceptual and provider-neutral level:
+
+- Foundations system scope and explicit exclusions;
+- conceptual modules, components, layers, responsibilities, and boundaries;
+- authority, trust, data, evidence, security, and privacy boundaries;
+- interfaces and dependency classes;
+- conceptual data, evidence, and control flows;
+- human oversight and human action boundaries;
+- deployment assumptions and provider-neutrality assumptions;
+- relationships to future runtime, provider, physical-action, and enterprise profiles;
+- architecture invariants, constraints, assumptions, risks, and owned open questions; and
+- relationships to the Constitution, Architecture Framework, Requirements Baseline, Asset Register,
+  traceability, conformance, evidence, governance exercises, release, and ratification.
+
+These outputs are views or annexes of one architecture specification. They are not separate
+architecture authorities.
+
+**Explicit exclusions:** WP-003 MUST NOT define or own:
+
+- the requirements baseline;
+- conformance profiles or conformance claims;
+- the engineering evidence model;
+- governance policy or authority routing;
+- release procedures or release approval;
+- Asset Register ownership or index control;
+- the complete traceability baseline;
+- runtime, API, storage, or deployment implementation;
+- deployment topology, provider selection, or model selection;
+- product or user-interface design; or
+- physical-action implementation.
+
+WP-003 may define the conceptual boundaries and constraints required by those downstream packages.
+It must not define APIs, database schemas, cloud or provider selections, model selections, runtime
+implementations, physical machinery, or product features.
+
+**Terminology control:** Architecture Framework and Asset Register definitions shall be reused.
+Architecture-specific terms such as conceptual component, boundary view, and profile relationship may
+be defined locally only where necessary to explain this architecture. A local meaning must not
+override an authoritative definition. Any unresolved global terminology conflict remains an open
+prerequisite or review finding and must not be silently resolved inside WP-003.
+
+**Downstream interfaces:**
+
+| Consumer | Information consumed | Dependency meaning |
+|---|---|---|
+| WP-004 Requirements Baseline | Scope, components, responsibilities, interfaces, and constraints | Provisional requirements may be drafted earlier; the final baseline consumes Review Ready or accepted scope |
+| WP-005 Asset Register Population | Architecture identity, version, owner, dependencies, and relationships | Provisional metadata may be registered earlier; final registration consumes the allocated identity and relationships |
+| WP-006 Traceability Baseline | Architecture anchors and upstream/downstream relationships | Final traceability coverage consumes the architecture and requirements baselines |
+| WP-007 Conformance Baseline | Architectural boundaries, constraints, exclusions, and applicable claims boundary | Conformance work may prepare provisionally; final profile evidence consumes accepted boundaries |
+| WP-008 Engineering Evidence Model | Evidence boundaries, provenance boundaries, evidence responsibilities, and limitations | Evidence-model work may prepare from existing sources; final semantics consume stable architecture boundaries |
+| WP-009 Governance Exercise | Architecture authority boundaries and representative decision/review scenarios | Exercise material may consume Review Ready architecture; WP-009 does not accept WP-003 |
+| WP-010 Release Rehearsal | Release applicability, architecture baseline dependencies, exclusions, and release-impact boundaries | Release rehearsal consumes Released architecture and required supporting evidence |
+| WP-011 AIOS v1.0 Ratification | Approved architecture baseline and supporting review, traceability, conformance, and release evidence | Ratification consumes the integrated release package; WP-003 does not ratify itself |
+
+**Evidence and acceptance criteria:** Document existence is not completion. WP-003 completion evidence
+must distinguish:
+
+1. architecture identity and registration status;
+2. scope, exclusions, structure, components, responsibilities, interfaces, and dependencies;
+3. data, evidence, authority, trust, security, privacy, human oversight, and human action boundaries;
+4. provider neutrality, deployment assumptions, constraints, assumptions, risks, invariants, and open questions;
+5. upstream and downstream traceability;
+6. downstream usability walkthroughs;
+7. architecture self-review and recorded alternatives;
+8. Architecture Review Authority evidence;
+9. Independent Review Authority evidence;
+10. finding dispositions with owners, evidence, and re-review conditions;
+11. normative M-11 acceptance by the effective Architecture Authority; and
+12. separate release/effectiveness evidence through the applicable release route.
+
+Formal M-11 acceptance requires constitutional transition, an effective Architecture Authority
+delegation, the required evidence, and completion of the applicable reviews. A review record or
+WP-009 exercise record is not acceptance.
+
+**Failure and change handling:** Missing authority, evidence, registration, or required review fails
+closed. Review findings return the asset to Revision or block it. Later requirements or evidence that
+reveal an architectural defect require a controlled change, ADR, revision, or successor record; the
+accepted historical record must not be silently rewritten. Superseded architecture remains readable,
+linked, and traceable to its successor.
+
+**Asset identifier control:** The proposed identifier AIOS-ARC-CORE-000001 is not allocated by
+WP-003 and is not created by this programme correction. Allocation or provisional reservation remains
+subject to the existing Asset Register process and the Records and Asset Register Custodian. If that
+process cannot reserve an identifier at intake, identifier allocation remains a prerequisite.
+
+**Risks:** Scope expansion, implementation leakage, vendor-specific assumptions, unsupported
+effectiveness claims, terminology drift, authority substitution, and a semantic dependency cycle
+between WP-003 and WP-009.
 
 **Current status:** Not Started
 
